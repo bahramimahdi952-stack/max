@@ -1,9 +1,9 @@
 # Mahdi Bahrami — Personal Portfolio
 
-A responsive Persian/English dark portfolio website.
+the site mahdi bahrami
 
 ## Run locally
-Open `index.html` in a browser. The hero image is in `assets/`.
+the site
 
 ## Before publishing
 - Add your real social profile URLs if you want more contact options.
