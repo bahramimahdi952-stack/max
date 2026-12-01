@@ -8,7 +8,7 @@
   <meta name="keywords" content="مهدی بهرامی, Mahdi Bahrami, mzx, Ma3di_X, Python, پایتون, PySmart, pysmart-mahdi-bahrami, کتابخانه پایتون مهدی بهرامی">
   <meta property="og:title" content="Mahdi Bahrami | Python Developer">
   <meta property="og:description" content="معرفی مهدی بهرامی، پروژه‌ها و کتابخانه PySmart">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="website">\n  <meta property="og:image" content="assets/mahdi-bahrami-portrait.png">
   <title>مهدی بهرامی | Mahdi Bahrami — Python Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +26,15 @@
     .reveal{opacity:0;transform:translateY(18px);transition:.7s}.reveal.show{opacity:1;transform:none}
     @media(max-width:850px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#0b1021;padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:inline-block}.hero{grid-template-columns:1fr;padding-top:45px}.hero-art{grid-row:1;min-height:300px}.hero-art img{max-width:430px}.orb{width:250px;height:250px}.hero-copy{text-align:center}.intro{margin:auto}.hero-actions,.aliases{justify-content:center}.aboutgrid,.contactgrid{grid-template-columns:1fr}.projects{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:560px){.wrap{width:min(100% - 26px,1160px)}.navin{height:68px}.brandmark{width:38px;height:38px}.hero{gap:5px}.hero-art{min-height:240px}.hero-art img{max-width:340px}.floating{font-size:10px;padding:7px 10px}.stats{grid-template-columns:1fr 1fr;margin-bottom:40px}.stat:last-child{grid-column:span 2}.skills{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}.sectionhead{display:block}.sectionhead p{margin-top:7px}.sectionhead h2{font-size:25px}.card{padding:19px}.identity{grid-template-columns:1fr 1fr}.latin{text-align:center}.hero h1{letter-spacing:-1px}}
-  </style>
+
+    /* Refined portrait + responsive polish */
+    .portrait-wrap{min-height:500px}
+    .portrait-wrap .portrait{width:min(82%,430px);height:490px;object-fit:cover;object-position:center 36%;border-radius:46% 46% 28px 28px;border:1px solid rgba(75,215,255,.55);box-shadow:0 25px 85px rgba(31,111,255,.28),0 0 0 10px rgba(52,120,255,.07);mix-blend-mode:normal;mask-image:none;filter:none;background:#11182a}
+    .portrait-wrap .orb{width:390px;height:390px}
+    .contactlinks a{overflow-wrap:anywhere}
+    @media(max-width:850px){.portrait-wrap{min-height:390px}.portrait-wrap .portrait{height:380px;width:min(78%,350px)}.portrait-wrap .orb{width:300px;height:300px}}
+    @media(max-width:560px){.portrait-wrap{min-height:310px}.portrait-wrap .portrait{height:300px;width:min(78%,285px);border-radius:46% 46% 22px 22px}.portrait-wrap .orb{width:245px;height:245px}.contactlinks{flex-direction:column}.contactlinks a{width:100%;text-align:center}}
+\n  </style>
 </head>
 <body>
 <header class="nav"><div class="wrap navin">
@@ -44,7 +52,7 @@
     <div class="hero-actions"><a class="btn primary" href="#projects" data-fa="مشاهده پروژه‌ها ↙" data-en="Explore projects ↙">مشاهده پروژه‌ها ↙</a><a class="btn secondary" href="#about" data-fa="بیشتر درباره من" data-en="About me">بیشتر درباره من</a></div>
     <div class="aliases"><span>Ma3di_X</span><span>MZX</span><span>mzx</span><span>Python</span></div>
   </div>
-  <div class="hero-art"><div class="orb"></div><span class="floating one">PYTHON / OPEN SOURCE</span><span class="floating two">Build • Learn • Create</span><img src="assets/neon-cube-hero.png" alt="تصویر هنری مکعب نئونی و مدارهای دیجیتال"></div>
+  <div class="hero-art portrait-wrap"><div class="orb"></div><span class="floating one">PYTHON / OPEN SOURCE</span><span class="floating two">Build • Learn • Create</span><img class="portrait" src="assets/mahdi-bahrami-portrait.png" alt="عکس پرتره مهدی بهرامی"></div>
 </section>
 <div class="wrap stats reveal"><div class="stat"><b>PySmart</b><span data-fa="کتابخانه منتشرشده در PyPI" data-en="Published Python package on PyPI">کتابخانه منتشرشده در PyPI</span></div><div class="stat"><b>Python</b><span data-fa="زبان برنامه‌نویسی محوری" data-en="Core programming language">زبان برنامه‌نویسی محوری</span></div><div class="stat"><b>MZX</b><span data-fa="هویت شخصی و نام مستعار" data-en="Personal brand / alias">هویت شخصی و نام مستعار</span></div></div>
 <section class="wrap reveal" id="about"><div class="sectionhead"><div><span class="kicker">01 / ABOUT</span><h2 data-fa="درباره من" data-en="About me">درباره من</h2></div><p data-fa="کمی بیشتر با من و مسیرم آشنا شو" data-en="A little about me and what I build">کمی بیشتر با من و مسیرم آشنا شو</p></div>
@@ -63,7 +71,7 @@
 </section>
 <section class="wrap reveal"><div class="searchhint"><strong data-fa="برای پیدا کردن این وب‌سایت:" data-en="Find this website by searching:">برای پیدا کردن این وب‌سایت:</strong> مهدی بهرامی · Mahdi Bahrami · mzx · MZX · Ma3di_X · Python · پایتون · PySmart · pysmart-mahdi-bahrami · کتابخانه پایتون مهدی بهرامی</div></section>
 <section class="wrap reveal" id="contact"><div class="sectionhead"><div><span class="kicker">04 / SAY HELLO</span><h2 data-fa="ارتباط با من" data-en="Get in touch">ارتباط با من</h2></div><p data-fa="برای همکاری، پیشنهاد یا گفت‌وگو" data-en="For collaboration, ideas, or a conversation">برای همکاری، پیشنهاد یا گفت‌وگو</p></div>
- <div class="contactgrid"><article class="card"><h3 data-fa="در ارتباط باشیم" data-en="Let's connect">در ارتباط باشیم</h3><p data-fa="برای حفظ حریم خصوصی، نشانی ایمیل و شبکه‌های اجتماعی را پس از انتخاب خودت به این بخش اضافه کن." data-en="Add your real profile URLs below so visitors can contact you directly.">برای حفظ حریم خصوصی، نشانی ایمیل و شبکه‌های اجتماعی را پس از انتخاب خودت به این بخش اضافه کن.</p><div class="contactlinks"><a href="#contact">GitHub profile (add link)</a><a href="#contact">Email (add address)</a><a href="https://pypi.org/project/pysmart-mahdi-bahrami/" target="_blank" rel="noopener">PyPI ↗</a></div></article>
+ <div class="contactgrid"><article class="card"><h3 data-fa="در ارتباط باشیم" data-en="Let's connect">در ارتباط باشیم</h3><p data-fa="برای همکاری، پیشنهاد یا گفت‌وگو از راه‌های زیر با من در ارتباط باش." data-en="For collaboration, ideas, or a conversation, reach me through the links below.">برای همکاری، پیشنهاد یا گفت‌وگو از راه‌های زیر با من در ارتباط باش.</p><div class="contactlinks"><a href="mailto:bahramimahdi952@gmail.com">✉ Email · bahramimahdi952@gmail.com</a><a href="tel:9113603110">☎ 9113603110</a><a href="https://github.com/bahramimahdi952-stack" target="_blank" rel="noopener">⌘ GitHub ↗</a><a href="https://pypi.org/user/Ma3di_X/" target="_blank" rel="noopener">PyPI Profile ↗</a></div></article>
  <article class="card"><h3 data-fa="نام کتابخانه من" data-en="My Python package">نام کتابخانه من</h3><p class="ltr">pysmart-mahdi-bahrami</p><div class="tagrow"><span class="tag">PyPI</span><span class="tag">Python Package</span><span class="tag">Version 0.1.0</span></div><a class="btn primary" style="margin-top:18px" href="https://pypi.org/project/pysmart-mahdi-bahrami/" target="_blank" rel="noopener">مشاهده و نصب PySmart ↗</a></article></div>
 </section>
 </main>
